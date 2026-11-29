@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-11-28T15:55:26+00:00",
+ "generated_at": "2026-11-29T15:57:47+00:00",
  "window_days": 90,
  "software": [
   {
@@ -342,6 +342,22 @@
    "score": 25
   },
   {
+   "id": "yt:wtaaIJk9occ",
+   "platform": "YouTube",
+   "title": "NVIDIA PiD + Steppe FREE 4K AI Image Upscale in ComfyUI (8GB VRAM Workflow)",
+   "channel": "The Local Lab",
+   "channel_id": "UCakoySAD-vTqG9EjXhH5r7w",
+   "url": "https://www.youtube.com/watch?v=wtaaIJk9occ",
+   "published": "2026-11-29T11:17:15+00:00",
+   "description": "Upscale any picture to 4K for free in ComfyUI with two new AI upscalers: NVIDIA PiD (the pixel diffusion decoder) and Steppe, a tiny 1-step latent upscaler from TensorForger. I compare them side by side on real photos, walk through the free 4K upscale workflow, fix the colour shift the tiled decode causes, show the MOSS Image 4-step version, and test both on 8 GB of VRAM.\n\n#ComfyUI #AIUpscale #loc",
+   "official": false,
+   "kind": "workflow",
+   "software": [
+    "comfyui"
+   ],
+   "score": 15
+  },
+  {
    "id": "yt:67F5IiVXq_4",
    "platform": "YouTube",
    "title": "MiniMax H3 Sulphur3 + 10Eros Max Full Breakdown (ComfyUI Tutorial)",
@@ -398,22 +414,6 @@
    "url": "https://www.youtube.com/watch?v=txSGP9ElUfs",
    "published": "2026-11-27T16:19:09+00:00",
    "description": "I just upgraded my free AI VFX pipeline - it's easier to use, more flexible and can produce longer shots!\n\nIf you like my work, please consider supporting us on Patreon: https://www.patreon.com/c/Mickmumpitz/posts\nFollow me on Twitter: https://x.com/mickmumpitz\n\nIn this ComfyUI tutorial I'll show you seven techniques to control your VFX shots, each getting a bit more complex: from simple prompt ed",
-   "official": false,
-   "kind": "workflow",
-   "software": [
-    "comfyui"
-   ],
-   "score": 15
-  },
-  {
-   "id": "yt:QCtVSA94l-M",
-   "platform": "YouTube",
-   "title": "n8n ComfyUI Workflow: Trigger ComfyUI From n8n and Get the Image #aiautomation #automation #n8n",
-   "channel": "Ahmad | AI Automation",
-   "channel_id": "UCndJsCumRxIZJ2W_i8y9dxw",
-   "url": "https://www.youtube.com/watch?v=QCtVSA94l-M",
-   "published": "2026-11-27T13:00:09+00:00",
-   "description": "Full Video: https://www.youtube.com/watch?v=nuUf3f36RUE\n\n📝 Join my Skool Community👇\nhttps://www.skool.com/ai-automation-kit-1930/about\n\nSee the result first: a blurry photo turned into a detailed one by a ComfyUI workflow that n8n started on its own. Then the whole flow in a minute: set your variables, start the workflow, wait and check the status, get the output URL and download the image.\n\n#aiau",
    "official": false,
    "kind": "workflow",
    "software": [
@@ -486,22 +486,6 @@
    "score": 15
   },
   {
-   "id": "yt:orQYqXbm5DM",
-   "platform": "YouTube",
-   "title": "AI Video Reverse Engineering: HyperFrames vs REA-Video vs ComfyUI Video Breakdown",
-   "channel": "ABV — AI · Books · Validation",
-   "channel_id": "UCwivRjryrkmZ3bMHUmNtykg",
-   "url": "https://www.youtube.com/watch?v=orQYqXbm5DM",
-   "published": "2026-11-25T20:19:22+00:00",
-   "description": "What if you could take an existing video, break it down shot by shot, understand exactly how it was made, and generate a detailed plan for recreating it using AI video models, motion graphics, or traditional production tools?\n\nIn this video, we explore three projects for AI-powered video reverse engineering: HeyGen HyperFrames reverse-any-video, ComfyUI-ReaVideoBreakdown, and REA-Video.\n\nThese too",
-   "official": false,
-   "kind": "workflow",
-   "software": [
-    "comfyui"
-   ],
-   "score": 15
-  },
-  {
    "id": "yt:n0KytBDzvww",
    "platform": "YouTube",
    "title": "Minimax H3 Music Video Workflow v24 – 4-Step Fix (ComfyUI)",
@@ -510,22 +494,6 @@
    "url": "https://www.youtube.com/watch?v=n0KytBDzvww",
    "published": "2026-11-25T10:22:27+00:00",
    "description": "#minimaxh3 #minimaxh3 #minimaxh3 \n\nWorkflow: https://www.patreon.com/ApexArtist/posts/minimax-h3-music-176148515\nCivitai: https://civitai.com/articles/39593/minimax-h3-native-music-video-preview-v23\n\nX: https://x.com/ApexArtistX\n\n📩 Business & collaborations: business@apexartist.space\n🌍 Website: https://apexartist.space\n\nWelcome to Apex Artist — your ultimate hub for ComfyUI workflows, AI-powered c",
-   "official": false,
-   "kind": "workflow",
-   "software": [
-    "comfyui"
-   ],
-   "score": 15
-  },
-  {
-   "id": "yt:x2a7cp1dlCU",
-   "platform": "YouTube",
-   "title": "ACE Step 1.5 + ComfyUI:  Workflow and Audio Generation",
-   "channel": "Matej Experiments",
-   "channel_id": "UCIG67FYQ4tFrK0Ms6mlLrzw",
-   "url": "https://www.youtube.com/watch?v=x2a7cp1dlCU",
-   "published": "2026-11-24T21:07:32+00:00",
-   "description": "Experience real-time AI audio generation with ACE Step 1.5 running in ComfyUI. This video showcases the model generating audio through a simple workflow, demonstrating its speed, quality, and capabilities on a local setup.\n\nACE Step 1.5 can create  wide range of audio content, making it a powerful addition to any AI workflow.\n\n\n#ComfyUI #ACEStep15 #AIAudio #AudioGeneration #RealtimeAI #LocalAI #Ge",
    "official": false,
    "kind": "workflow",
    "software": [
@@ -632,6 +600,54 @@
    "score": 15
   },
   {
+   "id": "yt:tECwf6bmWcU",
+   "platform": "YouTube",
+   "title": "MiniMax H3 Secrets: 7 Tricks I Tested in ComfyUI (+ What Failed)",
+   "channel": "Prince does AI",
+   "channel_id": "UCoE8zxPoW-rRUtuDcng2UBw",
+   "url": "https://www.youtube.com/watch?v=tECwf6bmWcU",
+   "published": "2026-11-29T10:04:56+00:00",
+   "description": "Seven MiniMax H3 tricks I tested on my own PC in ComfyUI, with the numbers from each test, then the honest part: what didn't work, and one I couldn't run. Everything is from my own runs on one PC (RTX 5090, 64 GB RAM), one seed, judged by eye. These are my results, not a lab benchmark.\n\nChapters\n0:00 7 MiniMax H3 tricks I tested\n0:26 Trick 1: pi-H3 in 2 steps\n1:42 Trick 2: Prompt H3 its own way\n2:",
+   "official": false,
+   "kind": "tutorial",
+   "software": [
+    "comfyui"
+   ],
+   "score": 10
+  },
+  {
+   "id": "yt:lmj-UH5_aQo",
+   "platform": "YouTube",
+   "title": "Make Your First AI Anime | Easy 5-Min Tutorial (ComfyUI MiniMax H3)",
+   "channel": "Melody Protocol",
+   "channel_id": "UCY81LdCMb2WP-TSYV-5904g",
+   "url": "https://www.youtube.com/watch?v=lmj-UH5_aQo",
+   "published": "2026-11-29T09:00:17+00:00",
+   "description": "Learn how to make your first consistent AI anime short film in ComfyUI using MiniMax H3 — step by step and 100% free on your own PC.\n\nDownload the free workflow, reference images, and prompts below, and follow along to generate all 4 connected anime scenes with the same character.\n\n🔗 Free Workflow, Models, Images & Prompts:\n• https://aikub.app/comfyui02/\n\n📺 Haven't installed the MiniMax H3 models ",
+   "official": false,
+   "kind": "tutorial",
+   "software": [
+    "comfyui"
+   ],
+   "score": 10
+  },
+  {
+   "id": "yt:TtOBSrrSRd4",
+   "platform": "YouTube",
+   "title": "How to Master Consistent AI Image Prompts | ComfyUI Tutorial",
+   "channel": "Ryan Brown",
+   "channel_id": "UCXIrsS9Pw7aRVMIINAtW2SA",
+   "url": "https://www.youtube.com/watch?v=TtOBSrrSRd4",
+   "published": "2026-11-28T23:00:26+00:00",
+   "description": "Learn how to build repeatable imaging prompts for Comfy UI to gain control over your output. Create consistent visual assets.\n\nThis tutorial shows you how to design a reliable prompt system that simplifies your workflow. By focusing on view control and keeping scenes simple, you can achieve predictable results every time you generate images. It is designed for creators who want to move past trial ",
+   "official": false,
+   "kind": "tutorial",
+   "software": [
+    "comfyui"
+   ],
+   "score": 10
+  },
+  {
    "id": "yt:ByqT5RdAfyA",
    "platform": "YouTube",
    "title": "Black Friday! Both my courses at their lowest price! Learn the fundamentals of compositing with Nuke",
@@ -680,22 +696,6 @@
    "score": 10
   },
   {
-   "id": "yt:8Rl-e7XmJGg",
-   "platform": "YouTube",
-   "title": "How to Use ComfyUI: A Beginner's Guide (Free, Z-Image-Turbo)",
-   "channel": "Nico Renders",
-   "channel_id": "UCshx8pnc1GHBE-6nOftnjKA",
-   "url": "https://www.youtube.com/watch?v=8Rl-e7XmJGg",
-   "published": "2026-11-27T17:00:35+00:00",
-   "description": "Find your way around ComfyUI in five minutes: move around the canvas, what nodes and links are, add your own, run, save, and get any workflow back from a picture. With the free Z-Image-Turbo model, on your own computer.\n\nNew to ComfyUI and Z-Image-Turbo? Start with the first video: https://www.youtube.com/watch?v=8QnF7OGU2m0\n\nWhat you need\n- ComfyUI 0.45 or newer (this video uses v0.45.0)\n- The th",
-   "official": false,
-   "kind": "tutorial",
-   "software": [
-    "comfyui"
-   ],
-   "score": 10
-  },
-  {
    "id": "yt:J9UTpf8bOLM",
    "platform": "YouTube",
    "title": "MiniMax H3 + ComfyUI: How to Control Multiple Voices in AI Videos",
@@ -720,38 +720,6 @@
    "url": "https://www.youtube.com/watch?v=nBL6W-pW5BE",
    "published": "2026-11-27T14:39:18+00:00",
    "description": "Want to connect Claude to ComfyUI and generate stunning AI images, videos, and 3D assets using simple text prompts? In this tutorial, I'll show you how to connect Claude to ComfyUI using Comfy MCP, allowing Claude to build workflows, discover models, execute generations, and retrieve the results directly from your conversations.\n\n**Here's what you'll learn:**\n- How to connect Claude to ComfyUI\n- H",
-   "official": false,
-   "kind": "tutorial",
-   "software": [
-    "comfyui"
-   ],
-   "score": 10
-  },
-  {
-   "id": "yt:qhTpSa_Y5ow",
-   "platform": "YouTube",
-   "title": "How to Use Motion Control in ComfyUI (Step-by-Step Guide 2026)",
-   "channel": "GuideGrid",
-   "channel_id": "UCAxZ5v9u46FAMTY0UUxxY8A",
-   "url": "https://www.youtube.com/watch?v=qhTpSa_Y5ow",
-   "published": "2026-11-27T13:00:05+00:00",
-   "description": "How to Use Motion Control in ComfyUI: This step-by-step guide for 2026 walks you through using motion control in ComfyUI to create smooth AI-driven animations. You'll learn to configure nodes, set motion keyframes, integrate Stable Diffusion models, and export frames with optimized render settings. The tutorial covers workflow best practices to streamline frame generation and ensure consistent res",
-   "official": false,
-   "kind": "tutorial",
-   "software": [
-    "comfyui"
-   ],
-   "score": 10
-  },
-  {
-   "id": "yt:VVzEDPiNPaw",
-   "platform": "YouTube",
-   "title": "Create AI Voiceovers with ComfyUI! | TTS Audio Suite Tutorial",
-   "channel": "AI UNLEASHED",
-   "channel_id": "UCXErw6IriG57HUKs8ygn9nQ",
-   "url": "https://www.youtube.com/watch?v=VVzEDPiNPaw",
-   "published": "2026-11-27T12:18:56+00:00",
-   "description": "Want to create AI voiceovers without recording your own voice?\n\nIn this tutorial, I'll show you how to use ComfyUI and TTS Audio Suite to generate AI speech from text.\n\nLearn how to explore the workflow, configure voice settings, and generate your own AI narration.\n\nPerfect for AI video creators and beginners exploring local text-to-speech tools.\n\n#comfyui  #tts  #aivoice  #texttospeech  #aitutori",
    "official": false,
    "kind": "tutorial",
    "software": [
@@ -1160,6 +1128,86 @@
    "score": 10
   },
   {
+   "id": "yt:5ve8YUwgW7s",
+   "platform": "YouTube",
+   "title": "Easy way to create videos in ComfyUI using LTX 2 5",
+   "channel": "WhatOrSomething",
+   "channel_id": "UCTZIrmldT1pwY73dVJ--duQ",
+   "url": "https://www.youtube.com/watch?v=5ve8YUwgW7s",
+   "published": "2026-11-29T10:22:33+00:00",
+   "description": "Learn how to create stunning videos using LTX 2.5 in ComfyUI with this easy step-by-step tutorial.\nWith only 16 GB RAM and 12 GB VRAM.\n\nNo complex setup – just a straightforward way to get high-quality results!\n\nVoiceover is AI-generated.\n\n\n\n\n#ComfyUI #AIVideo #LTX25 #AIGenerated #TextToVideo #AIArt #ArtificialIntelligence #VideoGeneration #GenerativeAI #TechTutorial #AiVideoTools #ContentCreation",
+   "official": false,
+   "kind": "other",
+   "software": [
+    "comfyui"
+   ],
+   "score": 0
+  },
+  {
+   "id": "yt:NnMYb8O3BEE",
+   "platform": "YouTube",
+   "title": "Hướng dẫn Comfyui : Buổi 35 - MINIMAX H3 vs LTX 2.3",
+   "channel": "Chung Shin AI",
+   "channel_id": "UCSKqG6Gv9qLpm2WeWSMliBA",
+   "url": "https://www.youtube.com/watch?v=NnMYb8O3BEE",
+   "published": "2026-11-29T10:00:08+00:00",
+   "description": "======================================================================\nBuổi 35 — MiniMax H3 đấu LTX 2.3: hành động, thoại, khớp miệng\n======================================================================\n\n📌 NỘI DUNG VIDEO\nMình đã học hai mô hình tạo video có tiếng là LTX 2.3 và MiniMax H3. Buổi này mình cho hai mô hình thi với nhau qua ba bài: hành động, thoại và khớp miệng, để bạn biết việc nào ",
+   "official": false,
+   "kind": "other",
+   "software": [
+    "comfyui"
+   ],
+   "score": 0
+  },
+  {
+   "id": "yt:sC656RRHtf0",
+   "platform": "YouTube",
+   "title": "I Built a GPU-Accelerated Defocus Tool for Nuke - Focus Without Lag",
+   "channel": "VFX SHOWDOWN",
+   "channel_id": "UCpDZCTkveqFBIRts8qvwGBw",
+   "url": "https://www.youtube.com/watch?v=sC656RRHtf0",
+   "published": "2026-11-29T06:30:18+00:00",
+   "description": "OPTICS DEPTH OF FIELD FOR NUKE | GPU-ACCELERATED BLINKSCRIPT TOOL (V1.0.0)\n\nIntroducing Optics Depth of Field – a GPU-accelerated depth-based defocus tool for Foundry Nuke, built using BlinkScript.\n\nDesigned to deliver fast performance with powerful creative controls, this tool lets you create realistic and stylized depth of field using your depth pass.\n\n✨ KEY FEATURES\n\n• GPU-accelerated BlinkScri",
+   "official": false,
+   "kind": "other",
+   "software": [
+    "nuke"
+   ],
+   "score": 0
+  },
+  {
+   "id": "yt:e5snI8HiHxk",
+   "platform": "YouTube",
+   "title": "ComfyUI Low V-Ram workflows",
+   "channel": "smallzero",
+   "channel_id": "UCaaSFMpvfls6kVC0TaEaCcg",
+   "url": "https://www.youtube.com/watch?v=e5snI8HiHxk",
+   "published": "2026-11-29T01:15:01+00:00",
+   "description": "Hey everyone! Today we're finally doing something a lot of you have been requesting: testing modern AI image and video models in ComfyUI on a 16GB graphics card!\n\nI'm usually running everything on my RTX 5090 with 128GB of system RAM, but I wanted to build something more affordable and realistic for people who don't have thousands of dollars to spend on AI hardware.\n\nSo I put together a second PC ",
+   "official": false,
+   "kind": "other",
+   "software": [
+    "comfyui"
+   ],
+   "score": 0
+  },
+  {
+   "id": "yt:CjNHzu878mU",
+   "platform": "YouTube",
+   "title": "Hướng dẫn Comfyui : Buổi 34 — Thoại tiếng Việt trên MiniMax H3 - H3 - FastH3 - Pika Flex",
+   "channel": "Chung Shin AI",
+   "channel_id": "UCSKqG6Gv9qLpm2WeWSMliBA",
+   "url": "https://www.youtube.com/watch?v=CjNHzu878mU",
+   "published": "2026-11-29T01:00:07+00:00",
+   "description": "======================================================================\nBuổi 34 — Thoại tiếng Việt trên MiniMax H3: so ba bản\n======================================================================\n\n📌 NỘI DUNG VIDEO\nBa buổi trước, video của mình đã có tiếng động và nhạc, nhưng chưa có ai nói tiếng Việt. Trong buổi này mình thử đúng chuyện đó trên MiniMax H3: hai nhân vật, hai câu thoại tiếng Việt, g",
+   "official": false,
+   "kind": "other",
+   "software": [
+    "comfyui"
+   ],
+   "score": 0
+  },
+  {
    "id": "yt:C5EHVj7wVs4",
    "platform": "YouTube",
    "title": "Probé 6 modelos open en ComfyUI para generar y editar imágenes | H3 Image vs Flux 3 Klein vs FIBO 2",
@@ -1224,6 +1272,22 @@
    "score": 0
   },
   {
+   "id": "yt:ROmX8y8Q4bc",
+   "platform": "YouTube",
+   "title": "Hướng dẫn Comfyui : Buổi 33 - Pika H3 Flex: LoRA 6 bước cho MiniMax H3",
+   "channel": "Chung Shin AI",
+   "channel_id": "UCSKqG6Gv9qLpm2WeWSMliBA",
+   "url": "https://www.youtube.com/watch?v=ROmX8y8Q4bc",
+   "published": "2026-11-28T10:00:07+00:00",
+   "description": "======================================================================\nBuổi 33 — Pika H3 Flex: LoRA 6 bước cho MiniMax H3, và so sánh ba cách chạy\n======================================================================\n\n📌 NỘI DUNG VIDEO\nHai buổi trước mình có hai cách chạy H3: bản gốc 20 bước thì chậm, FastH3 8 bước thì nhanh nhưng phải tải cả model mới. Hôm nay là cách thứ ba: giữ nguyên model gốc",
+   "official": false,
+   "kind": "other",
+   "software": [
+    "comfyui"
+   ],
+   "score": 0
+  },
+  {
    "id": "yt:29Bm7M2cnvk",
    "platform": "YouTube",
    "title": "Hướng dẫn Comfyui : Buổi 32 - FAST3 vs MINIMAXH3",
@@ -1248,54 +1312,6 @@
    "url": "https://www.youtube.com/watch?v=wCdEoJspz8o",
    "published": "2026-11-27T23:53:47+00:00",
    "description": "Hey everyone! 👋\nIt’s been a little while, but I’ve been heads-down developing something really exciting that I wanted to share with you all first: an automated 3D blockout pre-visualization custom node built directly for ComfyUI!\n\nOne of the hardest parts of directing AI video (especially with models like MiniMax-H3) is keeping camera angles, actor blocking, and spatial depth consistent across sho",
-   "official": false,
-   "kind": "other",
-   "software": [
-    "comfyui"
-   ],
-   "score": 0
-  },
-  {
-   "id": "yt:yUPghcM1lsc",
-   "platform": "YouTube",
-   "title": "MiniMax H3 in ComfyUI: Make 1 Photo Cry, Scream & Speak ($0)",
-   "channel": "Frame Zero Forensics",
-   "channel_id": "UC7nrY4dOTKzomdvaOY1O0gw",
-   "url": "https://www.youtube.com/watch?v=yUPghcM1lsc",
-   "published": "2026-11-27T17:00:14+00:00",
-   "description": "My first three MiniMax H3 acting tests at 2 AM looked like a haunted puppet chewing empty air—until I ditched front-facing mugshots and locked one 3/4 camera trick (03:16). One still image in ComfyUI (Singularity Ref2VA v2 + native Audio 1), dual RTX 3090s, $0 in cloud credits—and yes, even the voiceover runs locally.\n\nSkip the frozen-jaw rookie mistake: watch 03:16 before you drop a passport phot",
-   "official": false,
-   "kind": "other",
-   "software": [
-    "comfyui"
-   ],
-   "score": 0
-  },
-  {
-   "id": "yt:OZgR8spa6p4",
-   "platform": "YouTube",
-   "title": "Hướng dẫn Comfyui : Buổi 31 - MINIMAX H3",
-   "channel": "Chung Shin AI",
-   "channel_id": "UCSKqG6Gv9qLpm2WeWSMliBA",
-   "url": "https://www.youtube.com/watch?v=OZgR8spa6p4",
-   "published": "2026-11-27T15:00:06+00:00",
-   "description": "Hướng dẫn Comfyui : Buổi 31 - MINIMAX H3\n\n======================================================================\nBuổi 31 — MiniMax H3: tạo video có sẵn âm thanh\n======================================================================\n\n📌 NỘI DUNG VIDEO\nBuổi bổ sung này mình thử MiniMax H3, model tạo hình và tiếng trong cùng một lần chạy: video 24 fps, dài tới khoảng 15 giây, kèm tiếng động, lời thoại",
-   "official": false,
-   "kind": "other",
-   "software": [
-    "comfyui"
-   ],
-   "score": 0
-  },
-  {
-   "id": "yt:GeXZwuV4pDg",
-   "platform": "YouTube",
-   "title": "MiniMax H3 + Tessera: Upscale AI Videos to 4K & 8K! | ComfyUI",
-   "channel": "The Ai Blueprint",
-   "channel_id": "UCJEi1eXvBISn2fya1PAcNRg",
-   "url": "https://www.youtube.com/watch?v=GeXZwuV4pDg",
-   "published": "2026-11-27T14:11:52+00:00",
-   "description": "RunningHub Link : https://www.runninghub.ai?inviteCode=2ros5nl9\n\nINVITE CODE - 2ros5nl9\n\n- Free Tessera Workflow & MODELS Links - https://www.patreon.com/posts/176534932?utm_campaign=postshare_creator&utm_content=android_share\n\n- Tessera GitHub Repository: https://github.com/hashu786/ComfyUI-Tessera\n\n\nUpscale AI videos to 4K and beyond with Tessera + MiniMax H3 in ComfyUI! \n\n\nNo local setup, no po",
    "official": false,
    "kind": "other",
    "software": [
@@ -1416,22 +1432,6 @@
    "score": 0
   },
   {
-   "id": "yt:ncT-w83YmDE",
-   "platform": "YouTube",
-   "title": "Create Smooth RIM ECHO Effects in After Effects🔥",
-   "channel": "VFX NERO",
-   "channel_id": "UCSa_vWMhTrF3_hkCH7-ZYjw",
-   "url": "https://www.youtube.com/watch?v=ncT-w83YmDE",
-   "published": "2026-11-25T16:18:10+00:00",
-   "description": "00:00 result and intro\n00:12 making mask with mocha pro\n01:00 creating ae mask and making multiple layers of it\n01:17 key framing scale for each layer\n02:27 speed ramp hack (fr) with pre-comp\n03:49 radial blur for better look\n04:13 details for smoothness\n05:39 final details\n06:22 subscribe -.-\n\nWant to create this crazy RIM ECHO effect in Adobe After Effects?\nIn this tutorial, I'll show you how to",
-   "official": false,
-   "kind": "other",
-   "software": [
-    "mocha"
-   ],
-   "score": 0
-  },
-  {
    "id": "yt:6GWPWidqva8",
    "platform": "YouTube",
    "title": "I Built a GPU-Accelerated Defocus Tool for Nuke - Real Sensor Look",
@@ -1444,6 +1444,22 @@
    "kind": "other",
    "software": [
     "nuke"
+   ],
+   "score": 0
+  },
+  {
+   "id": "yt:EI6XmuOoCDs",
+   "platform": "YouTube",
+   "title": "MiniMax H3 Singularity V2 – Make AI Characters Sing and Talk in ComfyUI",
+   "channel": "AIFuture",
+   "channel_id": "UC1GDcxeDFwybU9xCMiQrJZQ",
+   "url": "https://www.youtube.com/watch?v=EI6XmuOoCDs",
+   "published": "2026-11-24T13:16:32+00:00",
+   "description": "In this video, we'll explore the MiniMax H3 Singularity workflow in ComfyUI, demonstrating two additional video generation techniques: Image + Audio to Video and Video-to-Video.\n\nLearn how to combine reference images, audio clips, video footage, and text prompts to create AI-generated videos using MiniMax H3 Singularity.\n\nWe'll walk through the workflow, demonstrate the settings, and showcase the ",
+   "official": false,
+   "kind": "other",
+   "software": [
+    "comfyui"
    ],
    "score": 0
   },
@@ -1532,7 +1548,7 @@
    "id": "yt:SK3B0WyrE8Y",
    "platform": "YouTube",
    "title": "ComfyUI Cloud Now Supports Custom Builds: Your Nodes, LoRAs & GPUs via API",
-   "channel": "ABV — AI · Books · Validation",
+   "channel": "ABV | AI, Technology & Creativity",
    "channel_id": "UCwivRjryrkmZ3bMHUmNtykg",
    "url": "https://www.youtube.com/watch?v=SK3B0WyrE8Y",
    "published": "2026-11-20T22:44:06+00:00",
@@ -1829,38 +1845,6 @@
    "kind": "other",
    "software": [
     "comfyui"
-   ],
-   "score": 0
-  },
-  {
-   "id": "yt:uyk11sccBaA",
-   "platform": "YouTube",
-   "title": "HDR AI Inpainting for VFX Is Here! LTX 2.5 + ACES + EXR",
-   "channel": "VFX SHOWDOWN",
-   "channel_id": "UCpDZCTkveqFBIRts8qvwGBw",
-   "url": "https://www.youtube.com/watch?v=uyk11sccBaA",
-   "published": "2026-10-19T06:30:09+00:00",
-   "description": "Can LTX 2.5 handle HDR workflows for VFX compositing? In this tutorial, I test LTX 2.5 IC Clean Plate LoRA and HDR Inpainting in ComfyUI, showcasing a workflow designed to preserve HDR image data from input to output.\n\nI’ll walk you through my custom workflow and demonstrate the results using ACES color space and OpenEXR (EXR) output, making it possible to integrate AI-generated clean plates and i",
-   "official": false,
-   "kind": "other",
-   "software": [
-    "comfyui"
-   ],
-   "score": 0
-  },
-  {
-   "id": "yt:RHTI7bBFxvM",
-   "platform": "YouTube",
-   "title": "Порядок линзовых эффектов в композе: от motion blur до зерна | ASC 05.05",
-   "channel": "CG ПОДКАСТ №1",
-   "channel_id": "UC-Jx1LvQmMXGuZAjAEb9Jxg",
-   "url": "https://www.youtube.com/watch?v=RHTI7bBFxvM",
-   "published": "2026-10-16T05:39:01+00:00",
-   "description": "В какой последовательности добавлять эффекты на шот: motion blur и трансформации, дисторсия, дефокус и боке, блики, зерно. Собираем всё на одном примере и разбираем, почему порядок важен.\n\nУрок из курса Awesome Senior Compositor (ASC) — теоретические лекции по композитингу в Nuke, которые проводились с 2020 по 2025 год. Весь курс по порядку — в плейлисте на канале.\n#композитинг #nuke #vfx",
-   "official": false,
-   "kind": "other",
-   "software": [
-    "nuke"
    ],
    "score": 0
   },
