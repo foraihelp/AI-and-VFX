@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-05T16:02:56+00:00",
+ "generated_at": "2026-12-06T16:05:10+00:00",
  "window_days": 90,
  "software": [
   {
@@ -310,14 +310,14 @@
    "score": 25
   },
   {
-   "id": "yt:lrzjT562B_4",
+   "id": "yt:4zQYLD3BZ-A",
    "platform": "YouTube",
-   "title": "My Free MiniMax H3 Workflow Now Holds Your Whole Cast in One File",
-   "channel": "Stuubzzz Creative Studios",
-   "channel_id": "UCw4baiEOwH_nubr870eHK1Q",
-   "url": "https://www.youtube.com/watch?v=lrzjT562B_4",
-   "published": "2026-12-05T14:46:42+00:00",
-   "description": "Use my new Minimax H3  ComfyUI workflow to manage your entire cast in one file with Refmixes. I show you how to swap outfits and pitch for total control.\n\nThis video walks through my latest local  AI video generation setup designed to streamline character consistency. By using specific prompts like liq.leather and liq.linen, you can swap clothing styles instantly while keeping your character intac",
+   "title": "ComfyUI Basics 02 | Build a Seven-Node Image Workflow from Scratch",
+   "channel": "Akindynos Kouts",
+   "channel_id": "UCfwm-69vMvARZNtn94n-rHg",
+   "url": "https://www.youtube.com/watch?v=4zQYLD3BZ-A",
+   "published": "2026-12-06T12:50:46+00:00",
+   "description": "Connect seven ComfyUI nodes on a blank canvas. Follow the checkpoint, prompts and latent through KSampler and VAE Decode until Save Image writes the finished still.\n\nPractice files (EN + EL) / Αρχεία εξάσκησης: https://drive.google.com/file/d/1WFTgACDZVYlndY8rW1LSmgiX_oPgd1Zc/view\nFull ComfyUI Basics course / Όλη η σειρά: https://www.youtube.com/playlist?list=PLE-30ntUh9ig\n\n0:00 Build the graph fr",
    "official": false,
    "kind": "workflow",
    "software": [
@@ -326,14 +326,14 @@
    "score": 15
   },
   {
-   "id": "yt:3uiZs8LFN44",
+   "id": "yt:BQZpZlDF3AI",
    "platform": "YouTube",
-   "title": "Auto-Blur Faces & License Plates in Any Video (ComfyUI + SAM 3 Workflow)",
-   "channel": "Patrick Sheedy",
-   "channel_id": "UCAMOUH9fMQWEBsiZrK7wvfw",
-   "url": "https://www.youtube.com/watch?v=3uiZs8LFN44",
-   "published": "2026-12-04T15:00:30+00:00",
-   "description": "🔗 Guide: https://patricksheedy.com/posts/video-auto-blur/\n\nTired of manually keyframing and tracking blurs in your video editor? In this tutorial, I’ll show you how to use ComfyUI and SAM3 (Segment Anything Model) to automatically detect, track, and blur faces, license plates, or any other object in your videos—even in crowded 4K street scenes.\n\nBy using the ComfyUI-VideoHelperSuite Meta Batch Man",
+   "title": "The Best AI Motion Transfer Workflow? Depth-Lock + Infinite Extension (ComfyUI + MiniMax H3)",
+   "channel": "xian guoqiang",
+   "channel_id": "UCuLkEqaFD3VYfFrbi4alAGw",
+   "url": "https://www.youtube.com/watch?v=BQZpZlDF3AI",
+   "published": "2026-12-06T08:36:51+00:00",
+   "description": "Most AI motion transfer workflows break after 5 seconds — hands drift, faces melt, and VRAM crashes.\nIn this 3-minute breakdown, you'll learn how to use the MiniMax H3 Dual-Pass ComfyUI workflow with Depth-Map Locking, an automated AI Agent Skill, and Dual-Track Tail-Frame Extension to generate crisp 704x1280 motion transfer videos of infinite length.\n\nChapters:\n00:00 Zero-Drift AI Motion Transfer",
    "official": false,
    "kind": "workflow",
    "software": [
@@ -342,14 +342,14 @@
    "score": 15
   },
   {
-   "id": "yt:8If863exO50",
+   "id": "yt:av_Nvmgolgg",
    "platform": "YouTube",
-   "title": "ComfyUI no abre tu workflow .json: revisa la extensión",
-   "channel": "PromptModelsStudio",
-   "channel_id": "UChTj727aVBGX5BeZPeKnsyw",
-   "url": "https://www.youtube.com/watch?v=8If863exO50",
-   "published": "2026-12-04T00:00:10+00:00",
-   "description": "Guardaste workflow.json y Comfy lo rechaza. En realidad se llama workflow.json.txt: Windows te estaba escondiendo el final del nombre.\n\nClase 01.05 de la Ruta de ComfyUI en español de Prompt Models (módulo M01 Tu compu sin miedo). La pregunta de esta clase: ¿Por qué tu archivo se llama \"workflow.json.txt\" y Comfy no lo abre?\n\nEn esta clase:\n• Qué te dice cada final: .safetensors, .json, .png, .bat",
+   "title": "MiniMax H3 Character Swap: Which Workflow for Which Shot? (13 Tested, 8GB VRAM)",
+   "channel": "True Visuals",
+   "channel_id": "UC3WYcj-OmKAS5rVy-AMAStQ",
+   "url": "https://www.youtube.com/watch?v=av_Nvmgolgg",
+   "published": "2026-12-05T22:07:33+00:00",
+   "description": "Character swap with MiniMax H3 can work perfectly on one video and fail on the next. Same character, same settings, different shot.\n\nIn this video I compare 13 ComfyUI workflows on 6 source videos (portrait and landscape, wide shot, medium shot and close-up), with the same character reference sheet, to see which one to use in which case. All of them run on an 8 GB card: everything here was generat",
    "official": false,
    "kind": "workflow",
    "software": [
@@ -488,6 +488,22 @@
    "score": 15
   },
   {
+   "id": "yt:tfhAmNrvvjA",
+   "platform": "YouTube",
+   "title": "The Ultimate Face Restoration Tutorial: Completely Fix Smeared Faces in AI Video",
+   "channel": "Aisley AI",
+   "channel_id": "UCYp4tK1dygweDq59-ihTWvg",
+   "url": "https://www.youtube.com/watch?v=tfhAmNrvvjA",
+   "published": "2026-12-05T23:15:40+00:00",
+   "description": "The Ultimate Face Restoration Tutorial: Completely Fix Smeared Faces in AI Video\n\n[Custom Nodes]\nhttps://github.com/drozbay/MaskVidExperiments\nhttps://github.com/ylchen333/ComfyUI-VOSR2\nhttps://github.com/Carasibana/ComfyUI-H3-FaceRefine/\n\n[Workflow]\nRunningHub: https://www.runninghub.ai/post/2128680820570333185/?inviteCode=6u89xsp9\nGitHub: https://github.com/AisleyTV/ComfyUI-Workflow/tree/main/26",
+   "official": false,
+   "kind": "tutorial",
+   "software": [
+    "comfyui"
+   ],
+   "score": 10
+  },
+  {
    "id": "yt:0cLTJUZV_DA",
    "platform": "YouTube",
    "title": "How to Use Mocha Pro in Premiere Pro",
@@ -500,22 +516,6 @@
    "kind": "tutorial",
    "software": [
     "mocha"
-   ],
-   "score": 10
-  },
-  {
-   "id": "yt:ibmE7-Hqoc0",
-   "platform": "YouTube",
-   "title": "Local AI Music Just Beat Suno v6 (YuE2 Install & ComfyUI Guide)",
-   "channel": "AI@Home",
-   "channel_id": "UCGAvugPg-wngLqvfNlvWjHg",
-   "url": "https://www.youtube.com/watch?v=ibmE7-Hqoc0",
-   "published": "2026-12-05T15:10:01+00:00",
-   "description": "YuE2 on our RTX 3060: original vocals, an editable ABC score, changed chords, and an approved jazz version with a saxophone ending. We show the failed first saxophone request and the actual correction: stronger instrument direction plus eight added instrumental bars, with the original vocal note events preserved.\n\nThe title refers to the authors' published WildSongBench SongBench Avg comparison, w",
-   "official": false,
-   "kind": "tutorial",
-   "software": [
-    "comfyui"
    ],
    "score": 10
   },
@@ -548,22 +548,6 @@
    "kind": "tutorial",
    "software": [
     "mocha"
-   ],
-   "score": 10
-  },
-  {
-   "id": "yt:4w68kJqs5xo",
-   "platform": "YouTube",
-   "title": "How to Use Wan 2.2 in ComfyUI (Full Tutorial 2026)",
-   "channel": "Knowcode",
-   "channel_id": "UCfJHGlv5_71SR-_ZO2TJBdw",
-   "url": "https://www.youtube.com/watch?v=4w68kJqs5xo",
-   "published": "2026-12-04T12:00:10+00:00",
-   "description": "How to Use Wan 2.2 in ComfyUI This full tutorial (2026) walks through installation, node setup, and workflow tips for using Wan 2.2 in ComfyUI to generate consistent images. Learn node configuration, prompt engineering, and integrating Wan 2.2 with Stable Diffusion pipelines. Follow step-by-step demos, example scenes, and export settings to get reliable outputs fast. Includes troubleshooting, perf",
-   "official": false,
-   "kind": "tutorial",
-   "software": [
-    "comfyui"
    ],
    "score": 10
   },
@@ -616,22 +600,6 @@
    "score": 10
   },
   {
-   "id": "yt:H8NJK6rn2W8",
-   "platform": "YouTube",
-   "title": "ComfyUI for Beginners: Create AI Videos Online Without Local Installation | RunningHub AI",
-   "channel": "AI Tech Pro",
-   "channel_id": "UC6-xI88JazkFnvGLQ-_kYQg",
-   "url": "https://www.youtube.com/watch?v=H8NJK6rn2W8",
-   "published": "2026-11-20T14:40:30+00:00",
-   "description": "🎁 **Claim Your FREE AI Credits Here:** 👉 https://www.runninghub.ai/invite-challenge?inviteCode=j8iqnkel Create stunning AI videos with **ComfyUI and Seedance 2.5** using RunningHub AI — no installation or powerful GPU required!\n\nExplore ready-to-use workflows and learn Text to Video, Image to Video, First & Last Frame, and Multi-Reference generation. I'll also show you how to create a cinematic mu",
-   "official": false,
-   "kind": "tutorial",
-   "software": [
-    "comfyui"
-   ],
-   "score": 10
-  },
-  {
    "id": "yt:2Njz-jLewM4",
    "platform": "YouTube",
    "title": "ComfyUI Samplers Explained: Best Sampler, Scheduler and Custom Sampler",
@@ -660,22 +628,6 @@
    "kind": "tutorial",
    "software": [
     "silhouette"
-   ],
-   "score": 10
-  },
-  {
-   "id": "yt:HAEC_S_z__w",
-   "platform": "YouTube",
-   "title": "Fix Missing Red Nodes in ComfyUI (3-Step Restoration Guide)",
-   "channel": "DevTrace",
-   "channel_id": "UCJCWvpF1A9FVuDU1WgLv_yg",
-   "url": "https://www.youtube.com/watch?v=HAEC_S_z__w",
-   "published": "2026-11-11T14:00:21+00:00",
-   "description": "Loaded a workflow in ComfyUI and saw bright red missing node errors? Here is the step-by-step tutorial to restore all missing custom nodes using ComfyUI Manager and Git Clone, plus how to install missing dependencies into ComfyUI's embedded Python.\n\n[FAST] CHAPTERS:\n0:00 - Beat 1: Red Missing Node Graph Failure\n0:14 - Beat 2: Custom Node Extension & Registry Architecture\n0:29 - Beat 3: Why Manual ",
-   "official": false,
-   "kind": "tutorial",
-   "software": [
-    "comfyui"
    ],
    "score": 10
   },
@@ -872,20 +824,164 @@
    "score": 10
   },
   {
-   "id": "yt:ljXZJv39Y5Y",
+   "id": "yt:9SsUb2rwx4U",
    "platform": "YouTube",
-   "title": "Nuke Camera tracking Tutorial 3D PART 06",
-   "channel": "GraphicsInspire",
-   "channel_id": "UCMLF17ZTu-clUXEmOu06LFQ",
-   "url": "https://www.youtube.com/watch?v=ljXZJv39Y5Y",
-   "published": "2026-09-07T12:00:34+00:00",
-   "description": "Learn 3D Camera Tracking in NUKE! 🎬🔥\n\nSee how NUKE CameraTracker analyzes footage, tracks points and creates a solved 3D camera for professional VFX compositing.\n\nFull tutorial covers 3D Camera Tracking, CameraTracker, Camera Solve, 3D Tracking, Matchmoving and VFX compositing in NUKE.\n\n🎬 Watch the complete tutorial on my channel.\n\n#Nuke #3DCameraTracking #VFX #CameraTracking #shorts",
+   "title": "Local AI Kung Fu Films in ComfyUI | H3, LoRA & BUNNY Bridge",
+   "channel": "Tao of AI",
+   "channel_id": "UCRz6WE9zrC1Ul8cuU3bvr3g",
+   "url": "https://www.youtube.com/watch?v=9SsUb2rwx4U",
+   "published": "2026-12-06T15:07:21+00:00",
+   "description": "Make a Hong Kong-style kung fu film locally with MiniMax H3 in ComfyUI. This AI video workflow combines character references, Wushu LoRA, BUNNY Bridge and motion context to create a complete fight scene with sound.\n\nSee how I draft action prompts with Codex and filmmaking skills, build the ComfyUI workflow, continue a scene from existing motion, and choose the best takes. Includes the full courtya",
    "official": false,
-   "kind": "tutorial",
+   "kind": "other",
    "software": [
-    "nuke"
+    "comfyui"
    ],
-   "score": 10
+   "score": 0
+  },
+  {
+   "id": "yt:KqF0iH1UR1g",
+   "platform": "YouTube",
+   "title": "ComfyUI Basics 00 | Install ComfyUI and Generate Your First Image",
+   "channel": "Akindynos Kouts",
+   "channel_id": "UCfwm-69vMvARZNtn94n-rHg",
+   "url": "https://www.youtube.com/watch?v=KqF0iH1UR1g",
+   "published": "2026-12-06T12:48:25+00:00",
+   "description": "Install ComfyUI, open the interface and run a workflow to produce your first image. Check that the output appears before moving on to the vase project.\n\nPractice files (EN + EL) / Αρχεία εξάσκησης: https://drive.google.com/file/d/1WFTgACDZVYlndY8rW1LSmgiX_oPgd1Zc/view\nFull ComfyUI Basics course / Όλη η σειρά: https://www.youtube.com/playlist?list=PLE-30ntUh9ig\n\n0:00 What is ComfyUI?\n0:20 Three fil",
+   "official": false,
+   "kind": "other",
+   "software": [
+    "comfyui"
+   ],
+   "score": 0
+  },
+  {
+   "id": "yt:AhMuMYMEo-c",
+   "platform": "YouTube",
+   "title": "🔥핫 강좌 🔥 매트릭스 뷸릿타임 360 Orbit 영상 제작하기",
+   "channel": "VFXEdu",
+   "channel_id": "UC3BaoTQ0TngNK0amK4I78Aw",
+   "url": "https://www.youtube.com/watch?v=AhMuMYMEo-c",
+   "published": "2026-12-06T05:40:36+00:00",
+   "description": "👍참고강좌 : https://youtu.be/28e2wm--sro\n👍Panorama-Stickers : https://github.com/nomadoor/ComfyUI-Panorama-Stickers\n👍BulletTime-Director : https://www.patreon.com/u84878820/posts/177398555\n👍MiniMax-H3 강좌 : https://www.youtube.com/playlist?list=PLB1BBlm55SLU\n\n#MiniMaxH3LongVideo #VFX #CG #AI영상편집 #바나나노드 #클린플레이트 #아포칼립스 #영상합성 #AI튜토리얼 #MiniMaxH3 #미니맥스h3",
+   "official": false,
+   "kind": "other",
+   "software": [
+    "comfyui"
+   ],
+   "score": 0
+  },
+  {
+   "id": "yt:BXhJ8OffNNw",
+   "platform": "YouTube",
+   "title": "ComfyUI теперь создаёт целые сайты! Бесплатно, локально и без облачного ИИ",
+   "channel": "Пиксель Про",
+   "channel_id": "UCzUdmVSghI1WXwOKD-vRRaQ",
+   "url": "https://www.youtube.com/watch?v=BXhJ8OffNNw",
+   "published": "2026-12-06T05:29:16+00:00",
+   "description": "ComfyUI теперь умеет создавать не только изображения, видео, музыку и 3D-модели, но и полноценные веб-сайты!\n\nComfyUI WebBuilder (SiteForge) — новый бесплатный инструмент, который превращает обычное текстовое описание в готовый сайт с индивидуальным дизайном, текстами, изображениями, логотипами, анимацией и даже фоновым видео.\n\nДостаточно написать одну строку текста, а искусственный интеллект само",
+   "official": false,
+   "kind": "other",
+   "software": [
+    "comfyui"
+   ],
+   "score": 0
+  },
+  {
+   "id": "yt:xsmX3a_nH_c",
+   "platform": "YouTube",
+   "title": "Who We Are?",
+   "channel": "i4AI",
+   "channel_id": "UCYeYJd5XjMlVE7C66M2ltAw",
+   "url": "https://www.youtube.com/watch?v=xsmX3a_nH_c",
+   "published": "2026-12-06T03:22:01+00:00",
+   "description": "Back after two years to experiment with local AI video generation—starting with one question: Who are we? A 77-second Arctic sci-fi thriller made with ComfyUI and LTX-2.5, assembled and sound-designed with FFmpeg.\n\nTimestamps:\n0:00 - Intro: 14AI.2027 / Who We Are?\n0:14 - The Arctic Shore & Polar Bear\n0:32 - The Morph & Standoff\n0:49 - Transporter Beam-Out & Whiteout\n1:01 - Closing Reflection\n\nWork",
+   "official": false,
+   "kind": "other",
+   "software": [
+    "comfyui"
+   ],
+   "score": 0
+  },
+  {
+   "id": "yt:8N0B7Vb97eE",
+   "platform": "YouTube",
+   "title": "ComfyUI desde la base: qué significa cada pieza | Laboratorio 000",
+   "channel": "ReD: IT & AI Ecosystems",
+   "channel_id": "UCcdmNWqIj0UHdC6LTjmoWtA",
+   "url": "https://www.youtube.com/watch?v=8N0B7Vb97eE",
+   "published": "2026-12-05T21:00:06+00:00",
+   "description": "🇺🇸 English subtitles available (CC) · Title and description in English.\n\nComfyUI explicado desde la base, caja por caja. Abrimos el ejemplo clásico de ComfyUI para Stable Diffusion XL, leemos qué hace cada uno de sus siete nodos y lo ejecutamos en una computadora local:\n- Load Checkpoint (MODEL, CLIP y VAE);\n- las indicaciones positiva y negativa;\n- Empty Latent Image y el espacio latente;\n- KSamp",
+   "official": false,
+   "kind": "other",
+   "software": [
+    "comfyui"
+   ],
+   "score": 0
+  },
+  {
+   "id": "yt:foILnS5OrOg",
+   "platform": "YouTube",
+   "title": "Why ComfyUI Desktop chat uses credits even when you render locally",
+   "channel": "Top K News",
+   "channel_id": "UCnNbK8gjUksE30OudKr4pJA",
+   "url": "https://www.youtube.com/watch?v=foILnS5OrOg",
+   "published": "2026-12-05T17:40:31+00:00",
+   "description": "Follow a red sneaker from a chat request to an image workflow you can edit. Chat uses Comfy Credits because the desktop agent uses an online language model to build the workflow. All-local image generation runs on your GPU, while partner nodes can use additional Comfy Credits.\n\nThe workflow is illustrated from Comfy’s published walkthrough. The sneaker image was AI-generated for this episode. Narr",
+   "official": false,
+   "kind": "other",
+   "software": [
+    "comfyui"
+   ],
+   "score": 0
+  },
+  {
+   "id": "yt:1kSZuG9tvPA",
+   "platform": "YouTube",
+   "title": "AI가 나한테 선비 옷을 입혔습니다｜ComfyUI PoseWear 설치·사용법",
+   "channel": "너무바쁜베짱이",
+   "channel_id": "UC4xLnbcb7AxfJ8wdkiobaKQ",
+   "url": "https://www.youtube.com/watch?v=1kSZuG9tvPA",
+   "published": "2026-12-05T16:45:37+00:00",
+   "description": "사람 사진, 옷, 포즈 세 장을 고르면 내 컴퓨터의 ComfyUI가 옷을 입혀 주는 웹앱 PoseWear를 RTX 3090으로 직접 써 봤습니다.\n기존 공개 모델(Qwen Image Edit 2511)을 옷장 3,200벌·포즈 카드와 묶어서 고르기만 하면 되게 만든 도구예요. 가입·결제 없이 무료(MIT)입니다.\n\n▶ 이 영상에서 한 것\n- 설치 팩 하나로 설치 → 내 ComfyUI에 연결 (3단계)\n- 첫 생성은 실패: PoseWear가 3분(180초)까지만 기다려서, 기본 20스텝으로는 시간 초과\n- Lightning 4스텝 LoRA로 바꾸니 RTX 3090에서 47초 성공\n- 같은 시드로 포즈만 바꿔 보기, 한국어로 시켜 보기\n- 엔딩: 몰래 저한테 선비 옷 입히기\n\n▶ 설치 팩 (너무바쁜베짱이)\n다운",
+   "official": false,
+   "kind": "other",
+   "software": [
+    "comfyui"
+   ],
+   "score": 0
+  },
+  {
+   "id": "yt:8dstHD5JCBs",
+   "platform": "YouTube",
+   "title": "【ComfyUI】MiniMax H3 Image 画像合成(I2I)を軽量×爆速化❗️16枚合成×20MPの最適化ワークフロー無料配布❗️",
+   "channel": "AI映像研究会",
+   "channel_id": "UCxeY8XAlk4n8ACivHwEUMbw",
+   "url": "https://www.youtube.com/watch?v=8dstHD5JCBs",
+   "published": "2026-12-05T15:39:48+00:00",
+   "description": "こんにちは！\n前回の T2I 編に続き、今回のテーマは\n「MiniMax H3 Image のI2I(画像編集)性能を\nMAX化するワークフロー」の研究です！^^\n\nそれと、MMH3-Imageの限界にトライしてみました。\n16枚画像合成で20MPにトライ！です。\n\nMMH3-Imageは、\n16枚のバラバラな写真を入力して、\n・20MPの映画ワンシーン\n・小文字クレジットまで100%正確な映画ポスター\nまで、言葉の指示だけで一発生成できちゃいます。\n\nですが！\n公式ワークフローそのまま使うと、\n・16本のスパゲッティ配線地獄\n・11枚参照で 542秒（約9分）の激重待ち時間\n・メモリ逼迫＆画像のぼやけ・色かぶり\nという３つの問題に直面します ^^;\n\nそこで今回は、5つのカスタムノードを組み合わせた\n「配線スッキリ × 542秒 → 187秒（約3倍速） × 20MP 完走」\nの最適化ワ",
+   "official": false,
+   "kind": "other",
+   "software": [
+    "comfyui"
+   ],
+   "score": 0
+  },
+  {
+   "id": "yt:lrzjT562B_4",
+   "platform": "YouTube",
+   "title": "MiniMax H3 in ComfyUI Just Got a Huge Free Upgrade",
+   "channel": "Stuubzzz Creative Studios",
+   "channel_id": "UCw4baiEOwH_nubr870eHK1Q",
+   "url": "https://www.youtube.com/watch?v=lrzjT562B_4",
+   "published": "2026-12-05T14:46:42+00:00",
+   "description": "Use my new Minimax H3  ComfyUI workflow to manage your entire cast in one file with Refmixes. I show you how to swap outfits and pitch for total control.\n\nThis video walks through my latest local  AI video generation setup designed to streamline character consistency. By using specific prompts like liq.leather and liq.linen, you can swap clothing styles instantly while keeping your character intac",
+   "official": false,
+   "kind": "other",
+   "software": [
+    "comfyui"
+   ],
+   "score": 0
   },
   {
    "id": "yt:L-3DExDs4Sk",
@@ -905,30 +1001,14 @@
    "score": 0
   },
   {
-   "id": "yt:1Fg-0Vdvrks",
+   "id": "yt:aO9N06IRtYY",
    "platform": "YouTube",
-   "title": "최강 얼굴 복원 기술 튜토리얼 AI 영상의 얼굴 뭉개짐 현상 완벽 해결 | ComfyUI 완벽 가이드 Part.76",
-   "channel": "조피디 연구소 JoPD LAB",
-   "channel_id": "UCuCzulk9kEH8e97QFF6YBfQ",
-   "url": "https://www.youtube.com/watch?v=1Fg-0Vdvrks",
-   "published": "2026-12-05T09:45:18+00:00",
-   "description": "최강 얼굴 복원 기술 튜토리얼 AI 영상의 얼굴 뭉개짐 현상 완벽 해결 | ComfyUI 완벽 가이드 Part.76\n\n[ComfyUI 추천 도서]\nComfyUI 최신판: https://kmong.com/self-marketing/705849/QATuxciS6P\n\nRunningHub 가입 링크: https://www.runninghub.ai/?inviteCode=6u89xsp9\n\n[Custom Nodes]\nhttps://github.com/drozbay/MaskVidExperiments\nhttps://github.com/ylchen333/ComfyUI-VOSR2\nhttps://github.com/Carasibana/ComfyUI-H3-FaceRefine/\n\n[workflow 자료실]\nRunningHub: ht",
-   "official": false,
-   "kind": "other",
-   "software": [
-    "comfyui"
-   ],
-   "score": 0
-  },
-  {
-   "id": "yt:28e2wm--sro",
-   "platform": "YouTube",
-   "title": "🔥현존 최강🔥비디오 Re-Shooting 워크플로우 (Comfyui)",
-   "channel": "VFXEdu",
-   "channel_id": "UC3BaoTQ0TngNK0amK4I78Aw",
-   "url": "https://www.youtube.com/watch?v=28e2wm--sro",
-   "published": "2026-12-05T05:06:53+00:00",
-   "description": "https://github.com/nomadoor/ComfyUI-Panorama-Stickers\nhttps://www.youtube.com/@UCHo7WEWH0ZkDYc7y-qMfnVw\n---------------------------------------------------------------\nMiniMax-H3 강좌 : https://www.youtube.com/playlist?list=PLB1BBlm55SLU\n\n#MiniMaxH3LongVideo #VFX #CG #AI영상편집 #바나나노드 #클린플레이트 #아포칼립스 #영상합성 #AI튜토리얼 #MiniMaxH3 #미니맥스h3",
+   "title": "Cómo abrir el .zip o .7z de ComfyUI sin romper nada",
+   "channel": "PromptModelsStudio",
+   "channel_id": "UChTj727aVBGX5BeZPeKnsyw",
+   "url": "https://www.youtube.com/watch?v=aO9N06IRtYY",
+   "published": "2026-12-04T23:30:07+00:00",
+   "description": "Arrastras a Comfy el .zip de workflows que bajaste y no pasa nada. Ver lo que hay dentro del paquete no es lo mismo que extraerlo.\n\nClase 01.06 de la Ruta de ComfyUI en español de Prompt Models (módulo M01 Tu compu sin miedo). La pregunta de esta clase: ¿Por qué lo que bajaste para Comfy llegó en un .zip y cómo lo abres sin romperlo?\n\nEn esta clase:\n• Por qué workflows, nodos y el portable de Comf",
    "official": false,
    "kind": "other",
    "software": [
@@ -1001,22 +1081,6 @@
    "score": 0
   },
   {
-   "id": "yt:U1xqBTVMbIk",
-   "platform": "YouTube",
-   "title": "Make AI Drama Videos on Your PC for $0 (Claude + ComfyUI)",
-   "channel": "AIVZA",
-   "channel_id": "UCQbynLeXpzu_2AysvKvLLdQ",
-   "url": "https://www.youtube.com/watch?v=U1xqBTVMbIk",
-   "published": "2026-12-03T22:45:12+00:00",
-   "description": "Make AI drama videos on your PC for $0 in AI fees, a free local AI video workflow with ComfyUI: Claude installs ComfyUI and the Wan 2.2 video model, an artifact dashboard (installed as an app) runs your shot list, and an overnight queue renders every shot. GPU and RAM you need, character sheets, voices, memory file, two takes per shot, redo notes, real lip-sync times on a 12 GB laptop GPU, when a ",
-   "official": false,
-   "kind": "other",
-   "software": [
-    "comfyui"
-   ],
-   "score": 0
-  },
-  {
    "id": "yt:K2jMyW8nuhM",
    "platform": "YouTube",
    "title": "Make Longer AI Videos Without Cuts (MiniMax H3 in ComfyUI)",
@@ -1041,22 +1105,6 @@
    "url": "https://www.youtube.com/watch?v=ggVXwi4lDcY",
    "published": "2026-12-03T15:23:38+00:00",
    "description": "In this tutorial, we're exploring Plato's Key with MiniMax H3 in ComfyUI to use different text encoders and see how they affect AI video generation!\n\nFREE Workflow & Model Links - https://www.patreon.com/posts/177148998?utm_campaign=postshare_creator&utm_content=android_share\n\nWe'll test different text encoders, including the standard setup, Qwen 3.5 9B, and Gemma 4 31B, and compare their results ",
-   "official": false,
-   "kind": "other",
-   "software": [
-    "comfyui"
-   ],
-   "score": 0
-  },
-  {
-   "id": "yt:XDOw7QqcQl8",
-   "platform": "YouTube",
-   "title": "ComfyUI para Archviz: Imagens, Vídeos e 3D com IA | Grade do Curso",
-   "channel": "Thi Lima",
-   "channel_id": "UC_PzuT4qFJ8HNjGfoJZm9Wg",
-   "url": "https://www.youtube.com/watch?v=XDOw7QqcQl8",
-   "published": "2026-12-03T12:37:36+00:00",
-   "description": "Aprenda ComfyUI para Archviz do zero: crie imagens realistas, renders, vídeos e modelos 3D com IA gratuita, rodando no seu próprio computador.\n\n🔥 Black Friday com 45% OFF por tempo limitado\n👉 Curso completo: https://www.thilima.com.br/comfyui\n\n✅ POR QUE FAZER O CURSO\n\n• IA gratuita e ilimitada na sua placa de vídeo, sem créditos nem mensalidades\n• Do zero ao avançado: instalação, interface, organi",
    "official": false,
    "kind": "other",
    "software": [
@@ -1161,22 +1209,6 @@
    "score": 0
   },
   {
-   "id": "yt:aqr0VcQnt4Y",
-   "platform": "YouTube",
-   "title": "STOP Paying for AI Tools! 🤯4 FREE AI Alternatives You Need in 2026 #aihacks #aitools #aicreators #ai",
-   "channel": "Ruling AI",
-   "channel_id": "UCdeb-GqSzAnOStne3PSNUmA",
-   "url": "https://www.youtube.com/watch?v=aqr0VcQnt4Y",
-   "published": "2026-12-01T13:36:35+00:00",
-   "description": "💸 Still paying for expensive AI subscriptions? You might not need to!\n\nIn this video, we're exploring 4 FREE AI alternatives that give you more control over your AI workflow without adding another subscription to your monthly bills.\n\n🔥 **4 FREE AI TOOLS FEATURED:**\n\n1️⃣ **ComfyUI** – Build your own AI image-generation workflows.\n\n2️⃣ **Wan 2.2** – Create AI videos from text and images using an ope",
-   "official": false,
-   "kind": "other",
-   "software": [
-    "comfyui"
-   ],
-   "score": 0
-  },
-  {
    "id": "yt:XAVciuSRUa0",
    "platform": "YouTube",
    "title": "Stop Using Bloated ComfyUI Nodes – Make Your Own",
@@ -1185,6 +1217,22 @@
    "url": "https://www.youtube.com/watch?v=XAVciuSRUa0",
    "published": "2026-11-30T22:11:18+00:00",
    "description": "ComfyUI nodes too complicated? In this video I show you how to vibe code your own custom ComfyUI nodes with ChatGPT or Claude. No coding skills needed. You'll learn how to create completely new nodes AND how to turn existing complex nodes like Face Detailer and Ultimate SD Upscale into super simple versions with just the settings you actually need.\n\nStep by step, I show you how to:\n\n- Vibe code a ",
+   "official": false,
+   "kind": "other",
+   "software": [
+    "comfyui"
+   ],
+   "score": 0
+  },
+  {
+   "id": "yt:9-ac1OqC6ZA",
+   "platform": "YouTube",
+   "title": "VIBE Coding ComfyUI - Livestream",
+   "channel": "Olivio Sarikas",
+   "channel_id": "UCCKx8mAHiFus-XYQLy_WnaA",
+   "url": "https://www.youtube.com/watch?v=9-ac1OqC6ZA",
+   "published": "2026-11-30T09:35:08+00:00",
+   "description": "Cool Shirts: https://www.qwertee.com/shop/tees?sort=price DISCOUNT CODE: Olivio\nSupport me on Patreon & get my WORKFLOWS: https://www.patreon.com/oliviotutorials\nGet 1€ Discont with Code \"Olivio\" on https://www.qwertee.com/\n\nJoint my Discord Group: https://discord.gg/XKAk7GUzAW\nJoin my Facebook Group: https://www.facebook.com/groups/theairevolution\n\n0:00 Introduction to Vibe Coding\n7:16 Omni Studi",
    "official": false,
    "kind": "other",
    "software": [
