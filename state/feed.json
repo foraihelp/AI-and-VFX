@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-28T17:26:43+00:00",
+ "generated_at": "2026-12-29T15:34:08+00:00",
  "window_days": 90,
  "software": [
   {
@@ -52,6 +52,22 @@
     "comfyui"
    ],
    "score": 115
+  },
+  {
+   "id": "yt:FZJ11qdB0Lg",
+   "platform": "YouTube",
+   "title": "ComfyUI Tutorial for Beginners: AI Agents, API Nodes & App Mode (2027)",
+   "channel": "ComfyUI",
+   "channel_id": "UCsOXR1n2MR15vuK2htE5EkQ",
+   "url": "https://www.youtube.com/watch?v=FZJ11qdB0Lg",
+   "published": "2026-12-28T17:55:12+00:00",
+   "description": "What's covered:\n\n→ API nodes: how they send work to hosted image, video, and language models, when they cost credits, and why your own VRAM doesn't matter\n→ LLMs in the graph: Gemini, ChatGPT, and OpenRouter nodes, and how system instructions shape every response\n→ An agentic workflow: one idea goes to three LLM agents (a cinematographer, a concept painter, and a synthwave designer) and comes back",
+   "official": true,
+   "kind": "tutorial",
+   "software": [
+    "comfyui"
+   ],
+   "score": 110
   },
   {
    "id": "yt:EAQqU2BuxRw",
@@ -262,6 +278,70 @@
    "score": 50
   },
   {
+   "id": "yt:RVdBgDu26ks",
+   "platform": "YouTube",
+   "title": "Can You Make a Series on 16GB VRAM? Yes, With This Workflow",
+   "channel": "Ok Todd AI",
+   "channel_id": "UCTR0YPSfZAu4iJoRpWOMTnQ",
+   "url": "https://www.youtube.com/watch?v=RVdBgDu26ks",
+   "published": "2026-12-29T15:00:04+00:00",
+   "description": "Can you create an entire AI video series on a graphics card with just 16GB of VRAM? That's exactly what I've been doing with MiniMax H3 and ComfyUI!\n\nIn this video, I take you behind the scenes of my AI comedy series, Buck Sizzle – the BBQ Lifeguard – and walk you through the workflow I actually use to produce my episodes.\n\nAfter creating more than 20 episodes, I've learned a lot about what works,",
+   "official": false,
+   "kind": "workflow",
+   "software": [
+    "comfyui"
+   ],
+   "score": 15
+  },
+  {
+   "id": "yt:grm4m_Do5lk",
+   "platform": "YouTube",
+   "title": "Wan 2.2 AI Video Without Monthly Credits: ComfyUI + Claude Workflow — Full Step-by-Step Guide",
+   "channel": "I Tech AI",
+   "channel_id": "UCu812vCRFZ-Pag7TzXFAElw",
+   "url": "https://www.youtube.com/watch?v=grm4m_Do5lk",
+   "published": "2026-12-29T14:00:23+00:00",
+   "description": "Wan 2.2 tutorial: Claude directs Wan 2.2 AI video through ComfyUI + comfyui-mcp — no monthly generation credits, full step-by-step.\nWe install ComfyUI and the Wan 2.2 model folders, install comfyui-mcp, connect Claude (clearly: not native — Claude to comfyui-mcp to ComfyUI to Wan 2.2 template), pick the TI2V-5B template, describe a scene, iterate like a director, batch scenes, then do the honest c",
+   "official": false,
+   "kind": "workflow",
+   "software": [
+    "comfyui"
+   ],
+   "score": 15
+  },
+  {
+   "id": "yt:hRKm4uUL1OI",
+   "platform": "YouTube",
+   "title": "MiniMax H3 Easy Workflow & Promptmixer: 15s High-Res AI Video on 12-16 GB VRAM (ComfyUI)",
+   "channel": "Murphylanga – AI Art & Tutorials",
+   "channel_id": "UCX3CsqqI_MtPiNPreR16q7Q",
+   "url": "https://www.youtube.com/watch?v=hRKm4uUL1OI",
+   "published": "2026-12-28T20:14:03+00:00",
+   "description": "In this Christmas special from the Murphy Crew, Vicky walks you through the new MiniMax H3 PIKA Easy Workflow for ComfyUI—running on NVIDIA cards starting at 12 GB VRAM and tested up to 15-second high-res clips on 16 GB VRAM.\n\n🇬🇧 ENGLISH VERSION 🇬🇧\nHappy Holidays from the entire Murphy Crew! 🎄✨\n(German text below! 👇) Schöne Weihnachtszeit von der kompletten Murphy Crew! 🎄✨\n\nToday we have a special",
+   "official": false,
+   "kind": "workflow",
+   "software": [
+    "comfyui"
+   ],
+   "score": 15
+  },
+  {
+   "id": "yt:SmJ2VaAdGsM",
+   "platform": "YouTube",
+   "title": "This UNCENSORED ComfyUI Model is better than Nano Banana (FREE WORKFLOW)",
+   "channel": "Ghost AI",
+   "channel_id": "UCz0KOhhk-d5gbxledw_R5Ug",
+   "url": "https://www.youtube.com/watch?v=SmJ2VaAdGsM",
+   "published": "2026-12-28T17:02:12+00:00",
+   "description": "Learn how to create hyper realistic AI influencer images in ComfyUI, keeping a consistent face and body across any image. With a custom ComfyUI workflow you get for FREE!\n\n----------------------------------------------\n\n🔥 Join the Ghost AI community on Skool (workflows, RunPod templates and step-by-step courses):\n\nhttps://www.skool.com/ghost-ai-lab-7759/about\n\n-------------------------------------",
+   "official": false,
+   "kind": "workflow",
+   "software": [
+    "comfyui"
+   ],
+   "score": 15
+  },
+  {
    "id": "yt:KPEHY_7ZDC4",
    "platform": "YouTube",
    "title": "Create a Triptych in ComfyUI | TRIPTYCH STUDIO Workflow Tutorial",
@@ -326,22 +406,6 @@
    "score": 15
   },
   {
-   "id": "yt:8tM4D9T7Z-s",
-   "platform": "YouTube",
-   "title": "From Jeep to Robot | Vizcom, VRED & ComfyUI Workflow Breakdown",
-   "channel": "3DCAMP",
-   "channel_id": "UCi-l3SRyUSOfPSGJoaIvR_g",
-   "url": "https://www.youtube.com/watch?v=8tM4D9T7Z-s",
-   "published": "2026-12-27T12:00:09+00:00",
-   "description": "How did I turn a Jeep Gladiator into a Transformers-inspired robot?\n\nIn this video, I break down my creative workflow using Vizcom, Autodesk VRED, and ComfyUI to develop the robot concept, generate a 3D model, and explore different visualization possibilities.\n\nI cover:\n\n- Automotive visualization in Autodesk VRED\n- Concept development using Vizcom\n- Generating a 3D robot model with ComfyUI\n- Comb",
-   "official": false,
-   "kind": "workflow",
-   "software": [
-    "comfyui"
-   ],
-   "score": 15
-  },
-  {
    "id": "yt:mR49HSgZzmc",
    "platform": "YouTube",
    "title": "MiniMax H3: Ultimate AI Video Workflow + Complete AI Short Film Tutorial (ComfyUI)",
@@ -374,22 +438,6 @@
    "score": 15
   },
   {
-   "id": "yt:qwWhw38w618",
-   "platform": "YouTube",
-   "title": "Qwen Image 2.1 ControlNet in ComfyUI, No Custom Nodes: Canny, Depth, Pose on a Rented GPU (RunPod)",
-   "channel": "FailedAIVideosAttempts",
-   "channel_id": "UCqRuWSGNdgjjQjBybbuRamA",
-   "url": "https://www.youtube.com/watch?v=qwWhw38w618",
-   "published": "2026-12-26T20:00:17+00:00",
-   "description": "Keep a photo's shape, change everything else: Qwen-Image-2.1 Turbo + Qwen-Image-2.1 Fun ControlNet Union in ComfyUI on a rented RunPod A40. Core nodes only (ComfyUI 0.40.0+): Canny edges, Depth Anything 3 depth, SDPose pose. One render per setting: a sample, not a promise.\n\nCost: about $0.17 for these steps (estimate): about 16.3 minutes of pod time from Deploy to Terminate, downloads included, ru",
-   "official": false,
-   "kind": "workflow",
-   "software": [
-    "comfyui"
-   ],
-   "score": 15
-  },
-  {
    "id": "yt:1TDoq3iW6z4",
    "platform": "YouTube",
    "title": "Create Full AI Music Videos & Films in ComfyUI | MiniMax H3 MultiTrack + H3 Director v2.0 Workflow",
@@ -406,22 +454,6 @@
    "score": 15
   },
   {
-   "id": "yt:wdEIAZL7J_Y",
-   "platform": "YouTube",
-   "title": "First Working MiniMax H3 on 16GB Mac Mini M4 (Black Screen FIXED) | Low VRAM ComfyUI Workflow",
-   "channel": "AI WITH JS DEV",
-   "channel_id": "UC-MPMySuxsGQaAfKoQ_O66w",
-   "url": "https://www.youtube.com/watch?v=wdEIAZL7J_Y",
-   "published": "2026-12-26T07:00:06+00:00",
-   "description": "First working MiniMax H3 text-to-video run on a base 16GB Mac Mini M4 in ComfyUI 0.47 / 0.49 / 0.50 (Apple Silicon MPS)—with the black screen issue fixed and real decoded video output shown on screen. Solution for all Mac users (M2 / M3 / M4, 16GB / 24GB / 32GB+).\n\n📺 Watch Previous Video (Black Screen & PyTorch 2.14 Test on 16GB Mac M4):\n👉 https://youtu.be/iNLtNcbBmDc\n\n🖥️ Remote Jarvis Access App ",
-   "official": false,
-   "kind": "workflow",
-   "software": [
-    "comfyui"
-   ],
-   "score": 15
-  },
-  {
    "id": "yt:_HTK25N9rgw",
    "platform": "YouTube",
    "title": "The Ultimate MiniMax H3 Workflow for ComfyUI: Seedance-Like Quality, Free",
@@ -430,22 +462,6 @@
    "url": "https://www.youtube.com/watch?v=_HTK25N9rgw",
    "published": "2026-12-25T16:03:36+00:00",
    "description": "The ultimate MiniMax H3 workflow for ComfyUI, and it runs fully local. One graph for music videos, short films and lip-synced dialogue, with a look that reminds me of Seedance. I build one shot of an AI music video step by step on my own 16 GB card: the character sheet, the first picture, a quick draft, and the real singing take. Then the same workflow makes a short drama and a Christmas movie.\n\nM",
-   "official": false,
-   "kind": "workflow",
-   "software": [
-    "comfyui"
-   ],
-   "score": 15
-  },
-  {
-   "id": "yt:INYeiXU_lls",
-   "platform": "YouTube",
-   "title": "Stop Paying for AI Image Generation & Edits | Free 8K ComfyUI Workflow",
-   "channel": "FrostCap Tech",
-   "channel_id": "UC48385f96Y1xlRSCr3qEplg",
-   "url": "https://www.youtube.com/watch?v=INYeiXU_lls",
-   "published": "2026-12-24T14:00:31+00:00",
-   "description": "Edit any photo with ONE prompt and keep the SAME face, in up to 8K. FrostCap Edit Image is a free ComfyUI workflow that runs on your own PC: no credits, no limits, no subscriptions.\n\n⬇️ DOWNLOAD THE WORKFLOW (FREE) + MODEL LIST: https://frostcaptech.com/software/frostcap-edit-image/\n\nIn this video I show you how to download it, set it up step by step, make your first edit, and get the best quality",
    "official": false,
    "kind": "workflow",
    "software": [
@@ -502,14 +518,14 @@
    "score": 15
   },
   {
-   "id": "yt:beeDmWGZ444",
+   "id": "yt:-G7uN2s08tA",
    "platform": "YouTube",
-   "title": "AI Character Replacement Tutorial: IShowSpeed + Doctor Doom Using AI – Here’s How (ComfyUI Tutorial)",
-   "channel": "Lacho AI | Fact or Hype?",
-   "channel_id": "UCcTeqQmb5EWg0-pfivIlNxw",
-   "url": "https://www.youtube.com/watch?v=beeDmWGZ444",
-   "published": "2026-12-27T19:36:28+00:00",
-   "description": "Watch Speed’s kick, then watch what happens when the scooter crosses the frame. I’ll show you how to set up ComfyUI, load a character reference and test SCAIL-2 on a short clip. The comparison includes an extra tracking repair and a Blender pass.\n\nWorkflow + illustrated setup guide\nhttps://drive.google.com/file/d/1dqrruyK28Z519iPzXM6KjgngTsM8I1_H/view\n\nUnzip the kit, open ComfyUI_Guide.html, then ",
+   "title": "1. Your first Anima image, explained from zero | ComfyUI + HaDeS Anima Suite",
+   "channel": "HaDeS",
+   "channel_id": "UCkxCoLXj8NhJzCkMs_nG2dg",
+   "url": "https://www.youtube.com/watch?v=-G7uN2s08tA",
+   "published": "2026-12-29T11:41:38+00:00",
+   "description": "Never used ComfyUI, or never tried Anima? We start from an empty canvas and build the workflow together: five nodes, and every value explained. What it is, why I choose it, and what happens if you change it.\n\n⚠ The video uses Anima Awakens Preview-2, which is still being tested. Today you can download Preview-1 with its own text encoder, T100, and follow every step: same workflow, same values. Jus",
    "official": false,
    "kind": "tutorial",
    "software": [
@@ -518,14 +534,46 @@
    "score": 10
   },
   {
-   "id": "yt:wn7zW545pJY",
+   "id": "yt:_reGEZfFTG0",
    "platform": "YouTube",
-   "title": "How to Connect ComfyUI to Cursor Using MCP – Run AI Workflows Without Manually Building Nodes",
-   "channel": "AiGuidePath",
-   "channel_id": "UCAaihouw7BS1rLufuB1Sjzw",
-   "url": "https://www.youtube.com/watch?v=wn7zW545pJY",
-   "published": "2026-12-27T18:15:32+00:00",
-   "description": "Connect ComfyUI to Cursor using MCP and generate an image from a plain English prompt. This walkthrough shows how Cursor sends a request to ComfyUI, queues the workflow and brings the result back to your chat.\n\nFollow the local setup to run models on your own GPU, or jump to 04:18 for Comfy Cloud. We test the connection with a red bicycle on a sunny beach, then build on that prompt with upscaling ",
+   "title": "How to Fix Faces in AI Videos - H3 Face Fix Tutorial and workflows",
+   "channel": "Dorothy Jean Thompson",
+   "channel_id": "UCrYI-17-6y2RlF0fQd0RRzA",
+   "url": "https://www.youtube.com/watch?v=_reGEZfFTG0",
+   "published": "2026-12-29T02:51:19+00:00",
+   "description": "Do faces in your AI videos fall apart as soon as your character steps back from the camera? These free ComfyUI workflows for MiniMax H3 generate your video and fix the face in one run.\n\nI know there are other workflows out there that do similar things, but I haven’t found one that works across multiple camera cuts or can consistently pick the singer out of a group of people and fix only their face",
+   "official": false,
+   "kind": "tutorial",
+   "software": [
+    "comfyui"
+   ],
+   "score": 10
+  },
+  {
+   "id": "yt:uK0BpOsz1Hg",
+   "platform": "YouTube",
+   "title": "iPhone Spatial Video Blender Tutorial #blender #comfyui #stereoscopic #3d #iphone",
+   "channel": "Jerry Sells",
+   "channel_id": "UC-pMAD6JWTHk-dwWp0Fi5XQ",
+   "url": "https://www.youtube.com/watch?v=uK0BpOsz1Hg",
+   "published": "2026-12-29T02:15:53+00:00",
+   "description": "Hello All, Here's a brief tutorial for the iPhone Spatial Stereo workflow using Blender, XGRIDS PortalCam, Blackmagic Design's Davinci Resolve and Meta's Quest 3. It's a brief tutorial of with the mindset for those who are familiar with software and stereoscopic workflows. I can create a much more in depth if there's an interest. \n\nI also thought the iPhone's Spatial Video workflow could be an aff",
+   "official": false,
+   "kind": "tutorial",
+   "software": [
+    "comfyui"
+   ],
+   "score": 10
+  },
+  {
+   "id": "yt:DUTkXR-z1Xs",
+   "platform": "YouTube",
+   "title": "This FREE AI Music Generator Is INSANE! (ComfyUI ACE Tutorial)",
+   "channel": "ALMA STUDIO",
+   "channel_id": "UCmWjxPFzzWpa6aVZxoUaRlQ",
+   "url": "https://www.youtube.com/watch?v=DUTkXR-z1Xs",
+   "published": "2026-12-28T23:54:41+00:00",
+   "description": "Create your own AI-generated music with **ComfyUI ACE Music V1 Flash + YuE32**!\n\nIn this tutorial, I'll show you how to generate a complete song using nothing but a text prompt and lyrics — including vocals, instruments, melodies, and different musical styles.\n\n🎵 **What you'll learn:**\n- Set up the ACE Music workflow in ComfyUI\n- Write a music prompt to define your sound\n- Add custom lyrics\n- Gene",
    "official": false,
    "kind": "tutorial",
    "software": [
@@ -758,6 +806,135 @@
    "score": 10
   },
   {
+   "id": "yt:RmpqiCay_YE",
+   "platform": "YouTube",
+   "title": "CAPTURE MOVIMENTOS FACIAIS COM IA! Aprenda a Instalar e Usar o MFM no ComfyUI!",
+   "channel": "Pyromancer AI e a pia da cozinha !",
+   "channel_id": "UC_SjApYSuFCaiXeCHCqlVGA",
+   "url": "https://www.youtube.com/watch?v=RmpqiCay_YE",
+   "published": "2026-12-29T12:00:05+00:00",
+   "description": "🚀 MFM NO COMFYUI: Transforme vídeos em modelos 3D e capture movimentos faciais para criar avatares com IA!\n\nBem-vindos a mais um vídeo do canal Pyromancer!\n\nHoje vamos conhecer e aprender a instalar o MFM (Motion from Motion) no ComfyUI, através do projeto desenvolvido por Alisson Anjos.\n\nEssa ferramenta permite extrair informações de movimento a partir de vídeos, criando referências tridimensiona",
+   "official": false,
+   "kind": "other",
+   "software": [
+    "comfyui"
+   ],
+   "score": 0
+  },
+  {
+   "id": "yt:p8nDSPhPiMA",
+   "platform": "YouTube",
+   "title": "Nuke Classic 3D vs New 3D System: Side by Side",
+   "channel": "VFX SHOWDOWN",
+   "channel_id": "UCpDZCTkveqFBIRts8qvwGBw",
+   "url": "https://www.youtube.com/watch?v=p8nDSPhPiMA",
+   "published": "2026-12-29T06:30:13+00:00",
+   "description": "Same PBR maps, same sphere, rendered in Nuke 17.1's classic 3D and the new USD 3D system. The new one gives slightly better shadows.\n\n▶ Full tutorial: https://youtu.be/r54qbn2vSvQ\n⬇ Project files (Patreon): https://www.patreon.com/vfxshowdown/posts/comfyui-image-to-179462626\n\n#Nuke #VFX #Compositing #USD #Shorts",
+   "official": false,
+   "kind": "other",
+   "software": [
+    "nuke",
+    "comfyui"
+   ],
+   "score": 0
+  },
+  {
+   "id": "yt:cLbvfWfNG9U",
+   "platform": "YouTube",
+   "title": "MiniMax H3 Long Video Generation — A New Way to Make AI Films in ComfyUI",
+   "channel": "Fran Solo",
+   "channel_id": "UCI0lgSkldTmbGHl8nvQrIuQ",
+   "url": "https://www.youtube.com/watch?v=cLbvfWfNG9U",
+   "published": "2026-12-29T06:13:26+00:00",
+   "description": "What if creating long AI films with **MiniMax H3 in ComfyUI** could be as intuitive as working in a dedicated filmmaking application?\n\nIntroducing **Meijin Film Studio**, my new work-in-progress project designed to simplify long-form AI video creation.\n\nRather than relying on a single model for an entire film, I'm exploring how different MiniMax H3 Singularity models and LoRA combinations can be u",
+   "official": false,
+   "kind": "other",
+   "software": [
+    "comfyui"
+   ],
+   "score": 0
+  },
+  {
+   "id": "yt:D2EIO2Z6eGs",
+   "platform": "YouTube",
+   "title": "Local AI 101 #10 — From Image to 3D Model | Trellis 2 Images to 3D",
+   "channel": "Derias Designs ",
+   "channel_id": "UCiZMp4Zb2R2ATOsVNw0NucA",
+   "url": "https://www.youtube.com/watch?v=D2EIO2Z6eGs",
+   "published": "2026-12-28T21:00:19+00:00",
+   "description": "▶️ Full course playlist (all 10 sessions): https://www.youtube.com/playlist?list=PLLdwHgjPqkOw\n\nLocal AI 101 session 10. Join: https://t.me/Comfyui101 | https://chat.whatsapp.com/Gx5P8EpcgwbBmqhZuDIav9?s=cl&p=a&iam=2\n\n#LocalAI #ComfyUI #Architecture",
+   "official": false,
+   "kind": "other",
+   "software": [
+    "comfyui"
+   ],
+   "score": 0
+  },
+  {
+   "id": "yt:5K59GEK4WFQ",
+   "platform": "YouTube",
+   "title": "Local AI 101 #08 — Custom Style LoRAs for Architecture | LTX 2.3",
+   "channel": "Derias Designs ",
+   "channel_id": "UCiZMp4Zb2R2ATOsVNw0NucA",
+   "url": "https://www.youtube.com/watch?v=5K59GEK4WFQ",
+   "published": "2026-12-28T20:59:22+00:00",
+   "description": "▶️ Full course playlist (all 10 sessions): https://www.youtube.com/playlist?list=PLLdwHgjPqkOw\n\nLocal AI 101 session 08 — LTX 2.3 Custom LoRAs. Join: https://t.me/Comfyui101 | https://chat.whatsapp.com/Gx5P8EpcgwbBmqhZuDIav9?s=cl&p=a&iam=2\n\n#LocalAI #ComfyUI #Architecture",
+   "official": false,
+   "kind": "other",
+   "software": [
+    "comfyui"
+   ],
+   "score": 0
+  },
+  {
+   "id": "yt:cDQRwwSQbjY",
+   "platform": "YouTube",
+   "title": "Local AI 101 #07 — Cinematic Interior Direction | LTX Director & LoRAs",
+   "channel": "Derias Designs ",
+   "channel_id": "UCiZMp4Zb2R2ATOsVNw0NucA",
+   "url": "https://www.youtube.com/watch?v=cDQRwwSQbjY",
+   "published": "2026-12-28T20:58:53+00:00",
+   "description": "▶️ Full course playlist (all 10 sessions): https://www.youtube.com/playlist?list=PLLdwHgjPqkOw\n\nLocal AI 101 session 07 — LTX 2.3 Director x LoRAs. Join: https://t.me/Comfyui101 | https://chat.whatsapp.com/Gx5P8EpcgwbBmqhZuDIav9?s=cl&p=a&iam=2\n\n#LocalAI #ComfyUI #Architecture",
+   "official": false,
+   "kind": "other",
+   "software": [
+    "comfyui"
+   ],
+   "score": 0
+  },
+  {
+   "id": "yt:aKK8Ax-mY7s",
+   "platform": "YouTube",
+   "title": "Local AI 101 #05 — Precise Render Control + AI Assistant | Masking & Local LLM",
+   "channel": "Derias Designs ",
+   "channel_id": "UCiZMp4Zb2R2ATOsVNw0NucA",
+   "url": "https://www.youtube.com/watch?v=aKK8Ax-mY7s",
+   "published": "2026-12-28T20:57:55+00:00",
+   "description": "▶️ Full course playlist (all 10 sessions): https://www.youtube.com/playlist?list=PLLdwHgjPqkOw\n\nLocal AI 101 session 05 — Masking x Local LLM. Join: https://t.me/Comfyui101 | https://chat.whatsapp.com/Gx5P8EpcgwbBmqhZuDIav9?s=cl&p=a&iam=2\n\n#LocalAI #ComfyUI #Architecture",
+   "official": false,
+   "kind": "other",
+   "software": [
+    "comfyui"
+   ],
+   "score": 0
+  },
+  {
+   "id": "yt:6_zOBE1NWq8",
+   "platform": "YouTube",
+   "title": "Orange: ComfyUI With One Button (Free, on a Mac)",
+   "channel": "AI Motion Studio",
+   "channel_id": "UC4a-8irBWIkrEUk5h_C-c5A",
+   "url": "https://www.youtube.com/watch?v=6_zOBE1NWq8",
+   "published": "2026-12-28T16:00:39+00:00",
+   "description": "ComfyUI can do almost everything, but it looks like a box full of cables. Orange is a free app that hides all of it behind one text field and one button. The mascot is an orange cat in a lamp, so I gave it three wishes: a picture from one sentence, a tiny picture made four times bigger, and my own workflow as a button.\n\nI install Orange and ComfyUI with Pinokio, click by click, on a Mac with 18 GB",
+   "official": false,
+   "kind": "other",
+   "software": [
+    "comfyui"
+   ],
+   "score": 0
+  },
+  {
    "id": "yt:E5QePKFXq3k",
    "platform": "YouTube",
    "title": "ComfyUI: Kandinsky ImageSR 2.0 — Tiled Upscaling for Large Images",
@@ -838,22 +1015,6 @@
    "score": 0
   },
   {
-   "id": "yt:k29G_JNkFOg",
-   "platform": "YouTube",
-   "title": "Copy Any Acting to Your AI Character - FREE Face Motion in ComfyUI (MiniMax H3)",
-   "channel": "Learn AI Labs",
-   "channel_id": "UCwRtYHcbgyt6Z4egvrHFpDw",
-   "url": "https://www.youtube.com/watch?v=k29G_JNkFOg",
-   "published": "2026-12-28T13:00:35+00:00",
-   "description": "Copy the facial acting from any short video onto your AI character, for free, in ComfyUI. Google GNM turns the face into a blue 3D head, and MiniMax H3 with the Face Motion LoRA makes a new video where your character does the same acting: smiles, eyes, mouth and head moves.\n\nEasy step-by-step tutorial for beginners.\n\nFree workflow, model links and install steps: https://learn.gitsolu.com/tutorials",
-   "official": false,
-   "kind": "other",
-   "software": [
-    "comfyui"
-   ],
-   "score": 0
-  },
-  {
    "id": "yt:w52BeMPYLCY",
    "platform": "YouTube",
    "title": "Turn a Phone Photo Into a Seamless Texture | ComfyUI",
@@ -870,22 +1031,6 @@
    "score": 0
   },
   {
-   "id": "yt:uWDBHbleFW0",
-   "platform": "YouTube",
-   "title": "047.2단계로도 충분한 고화질영상 - Minimax H3 사실적인 얼굴 디테일 표현 + NO!! UPSCALE | ComfyUI",
-   "channel": "AI 마야진 (Design AI Mayajin)",
-   "channel_id": "UCQd9Od8HpUcq8x9tPXWvFfg",
-   "url": "https://www.youtube.com/watch?v=uWDBHbleFW0",
-   "published": "2026-12-28T03:29:28+00:00",
-   "description": "#ai #comfyui #midjourney \n📥 *워크플로어 다운로드 Workflow Download*\n\n1. 일반 다운로드 : https://sheer-summer-4dc.notion.site/047-2-Minimax-H3-NO-UPSCALE-ComfyUI-43824360c8bf8038a2fad42ce9b7ffc2\n2. 멤버십 다운로드 : 멤버십 가입후 아래 영상 댓글 확인\n🔗 https://www.youtube.com/watch?v=_NSu05IaAb4\n\n=====================================================\n## Model Links (for Local Users)\n\n------------------------------------------------\n* 모",
-   "official": false,
-   "kind": "other",
-   "software": [
-    "comfyui"
-   ],
-   "score": 0
-  },
-  {
    "id": "yt:OpaXqOd69Rg",
    "platform": "YouTube",
    "title": "274s Down to 92s! 3x Faster H3 Video! Stack LiteCa & CrispVAE in ComfyUI",
@@ -894,54 +1039,6 @@
    "url": "https://www.youtube.com/watch?v=OpaXqOd69Rg",
    "published": "2026-12-28T01:52:23+00:00",
    "description": "Even with an 8-step Turbo LoRA and Sol Attention enabled, rendering a 10-second 768p MiniMax H3 video on an RTX 4090 still takes ~274 seconds. Today, we introduce and stack two brand-new acceleration technologies—LiteCa and CrispVAE—to slash that render time down to 92 seconds (nearly 3x faster!) ⚡🔥\nBest of all? Both techniques are completely stackable with your existing SelfLift 2-stage progressi",
-   "official": false,
-   "kind": "other",
-   "software": [
-    "comfyui"
-   ],
-   "score": 0
-  },
-  {
-   "id": "yt:HqB6wlKW_cw",
-   "platform": "YouTube",
-   "title": "MiniMax H3 Motion Transfer V2 vs V1 — REAL ComfyUI Test on Google Colab (L4)",
-   "channel": "Eye For AI",
-   "channel_id": "UCmRg6NJrBxl8GWHv0DzYSiw",
-   "url": "https://www.youtube.com/watch?v=HqB6wlKW_cw",
-   "published": "2026-12-28T01:00:16+00:00",
-   "description": "Can MiniMax H3 Motion Transfer V2 follow sharp full-body dance moves without losing the character's identity? I tested the native ComfyUI V1 and V2 first-pass recipes on Google Colab using the same source motion, Goop reference image, dimensions, frames and seed. The native outputs have no audio; the intro uses original editorial sound design beneath the narration. Watch the real results, learn wh",
-   "official": false,
-   "kind": "other",
-   "software": [
-    "comfyui"
-   ],
-   "score": 0
-  },
-  {
-   "id": "yt:W0ebvB5DjUs",
-   "platform": "YouTube",
-   "title": "ContinuumFX: Seamless 5-Minute Ambient Music & Stems in ComfyUI (AudioCrossfadeLoop)",
-   "channel": "laisve",
-   "channel_id": "UCZxN7NGXEuPxsPE3Xbx4Ymg",
-   "url": "https://www.youtube.com/watch?v=W0ebvB5DjUs",
-   "published": "2026-12-27T19:42:11+00:00",
-   "description": "Short AI audio generations almost always give themselves away at the loop point—clicks, volume dips, and obvious 30-second repetition. ContinuumFX solves that inside ComfyUI.\n\nIn this walkthrough, I show how the 5-channel ContinuumFX ambient studio pairs four prime-length Stable Audio Open layers (29s, 37s, 43s, and 41s) with an optional VST3 synth + effects lane, using my custom AudioCrossfadeLoo",
-   "official": false,
-   "kind": "other",
-   "software": [
-    "comfyui"
-   ],
-   "score": 0
-  },
-  {
-   "id": "yt:Vb72EhgeryA",
-   "platform": "YouTube",
-   "title": "Continuum Music Suite: VST3 Paths, .bin Preset Capture & Live LFOs (ComfyUI Setup)",
-   "channel": "laisve",
-   "channel_id": "UCZxN7NGXEuPxsPE3Xbx4Ymg",
-   "url": "https://www.youtube.com/watch?v=Vb72EhgeryA",
-   "published": "2026-12-27T19:33:37+00:00",
-   "description": "Downloaded ContinuumFX, ContinuumPoly, or ContinuumSeq from GitHub and noticed every VST3 slot is set to \"None\"? That’s intentional so the workflows stay portable and load without missing-plugin errors on your machine.\n\nIn this 3-minute companion guide, I walk through automatic VST3 folder scanning, custom path overrides, capturing exact plugin states as headless .bin presets, and animating parame",
    "official": false,
    "kind": "other",
    "software": [
@@ -1031,6 +1128,22 @@
    "score": 0
   },
   {
+   "id": "yt:DLdyUG9pVgs",
+   "platform": "YouTube",
+   "title": "This Open-Source AI Can Think, Draw and Fix Mistakes | SenseNova U1.6 in ComfyUI",
+   "channel": "ComfyUI Workflow Blog",
+   "channel_id": "UCENpHj4RqKfxaAGbiDp0QAA",
+   "url": "https://www.youtube.com/watch?v=DLdyUG9pVgs",
+   "published": "2026-12-26T12:30:22+00:00",
+   "description": "I ran the same bicycle prompt twice with SenseNova U1.6 in ComfyUI. The bike looked better with Image Thinking and Interleave turned on together.\n\nThen I tested Self-Correction on a poster. It caught several mistakes, but I had to ask it to check both text boxes to get the result I wanted.\n\nOn the first pass, the line below SERENITY became much clearer. Look closely at the last line in the second ",
+   "official": false,
+   "kind": "other",
+   "software": [
+    "comfyui"
+   ],
+   "score": 0
+  },
+  {
    "id": "yt:KrmA6FIlqvg",
    "platform": "YouTube",
    "title": "Como fazer um anime com ia aula 4 instalando o Minimax h3 easy",
@@ -1039,38 +1152,6 @@
    "url": "https://www.youtube.com/watch?v=KrmA6FIlqvg",
    "published": "2026-12-25T23:00:09+00:00",
    "description": "Quarta videoaula da série sobre como fazer anime com IA no canal \"animaai24fps\" Neste vídeo, mostramos como baixar e instalar o Minimax H3 Easy (custom node para o ComfyUI).\nO que você vai ver nesta aula:\nComo localizar o repositório do Minimax H3 Easy no GitHub e copiar o link via botão Code\nComo acessar a pasta custom_nodes do ComfyUI e abrir o CMD direto pela barra de endereço\nComo clonar o pro",
-   "official": false,
-   "kind": "other",
-   "software": [
-    "comfyui"
-   ],
-   "score": 0
-  },
-  {
-   "id": "yt:tw3W0DNO80Q",
-   "platform": "YouTube",
-   "title": "SenseNova U1.6! Self-Correcting Image Generation & Editing | ComfyUI",
-   "channel": "The Ai Blueprint",
-   "channel_id": "UCJEi1eXvBISn2fya1PAcNRg",
-   "url": "https://www.youtube.com/watch?v=tw3W0DNO80Q",
-   "published": "2026-12-25T14:58:55+00:00",
-   "description": "Discover SenseNova U1.6, a new AI image generation and editing model with an impressive self-correction capability! In this tutorial, I'll show you how to use SenseNova U1.6 in ComfyUI to generate images, edit existing images, and fix visual imperfections and text errors.\n\nFREE WORKFLOW AND MODEL LINKS - \nhttps://www.patreon.com/posts/179351340?utm_campaign=postshare_creator&utm_content=android_sh",
-   "official": false,
-   "kind": "other",
-   "software": [
-    "comfyui"
-   ],
-   "score": 0
-  },
-  {
-   "id": "yt:YIrWEZxIbrs",
-   "platform": "YouTube",
-   "title": "FREE on Kaggle: ComfyUI MOSS, Ideogram 4.6, Krea 2, FLUX.2, Z-Image, SDXL, Wan, Ming, Kandinsky",
-   "channel": "Eye For AI",
-   "channel_id": "UCmRg6NJrBxl8GWHv0DzYSiw",
-   "url": "https://www.youtube.com/watch?v=YIrWEZxIbrs",
-   "published": "2026-12-25T00:14:37+00:00",
-   "description": "30 tested workflows. 10 model packs. One free Kaggle T4.\n\nGet the notebook: https://www.kaggle.com/code/eyeforai/eyes4ai-comfyui-model-hub-30-free-workflows\nOpen it in Kaggle, choose Copy & Edit or download it, then follow the video.\n\nI created an easy-to-use ComfyUI model hub that automatically downloads the selected pack, checks model storage, installs editable workflows and opens a convenient c",
    "official": false,
    "kind": "other",
    "software": [
@@ -1219,6 +1300,22 @@
    "kind": "other",
    "software": [
     "nuke"
+   ],
+   "score": 0
+  },
+  {
+   "id": "yt:WPlGiIAbu98",
+   "platform": "YouTube",
+   "title": "ComfyUI FaceDetailer: Does It Actually Fix Bad AI Faces?",
+   "channel": "Prince does AI",
+   "channel_id": "UCoE8zxPoW-rRUtuDcng2UBw",
+   "url": "https://www.youtube.com/watch?v=WPlGiIAbu98",
+   "published": "2026-12-12T17:00:25+00:00",
+   "description": "Does the ComfyUI FaceDetailer really fix AI faces? I ran Z-Image Turbo twice on my own PC, once on its own and once with FaceDetailer from the Impact Pack custom nodes, with the SAME prompt and seed, so both start from the identical picture and only the faces change. 16 crowd and group shots where faces are often small (a choir, a group photo from far away, a wedding from across the room, a stadiu",
+   "official": false,
+   "kind": "other",
+   "software": [
+    "comfyui"
    ],
    "score": 0
   },
@@ -1384,22 +1481,6 @@
    "score": 0
   },
   {
-   "id": "yt:CdGv2AAnE58",
-   "platform": "YouTube",
-   "title": "I Built a GPU-Accelerated Defocus Tool for Nuke!",
-   "channel": "VFX SHOWDOWN",
-   "channel_id": "UCpDZCTkveqFBIRts8qvwGBw",
-   "url": "https://www.youtube.com/watch?v=CdGv2AAnE58",
-   "published": "2026-11-23T06:15:08+00:00",
-   "description": "OPTICS DEPTH OF FIELD FOR NUKE | GPU-ACCELERATED BLINKSCRIPT TOOL (V1.0.0)\n\nIntroducing OpticsDOF – a GPU-accelerated depth-based defocus tool for Foundry Nuke, built using BlinkScript.\n\nDesigned to deliver fast performance with powerful creative controls, this tool lets you create realistic and stylized depth of field using your depth pass.\n\n✨ KEY FEATURES\n\n• GPU-accelerated BlinkScript processin",
-   "official": false,
-   "kind": "other",
-   "software": [
-    "nuke"
-   ],
-   "score": 0
-  },
-  {
    "id": "yt:fjwoIQjOwUo",
    "platform": "YouTube",
    "title": "Wheel Burnout VFX in After Effects | MOCHA AE",
@@ -1541,24 +1622,6 @@
    "kind": "other",
    "software": [
     "silhouette"
-   ],
-   "score": 0
-  },
-  {
-   "id": "yt:AOPMwo7gYXE",
-   "platform": "YouTube",
-   "title": "Roto showreel 2026",
-   "channel": "pawan Kumar",
-   "channel_id": "UCr_kCda_FyX_KcVZBPCf55w",
-   "url": "https://www.youtube.com/watch?v=AOPMwo7gYXE",
-   "published": "2026-09-30T09:25:41+00:00",
-   "description": "Welcome to my VFX Rotoscoping Showreel  This reel features my best and cleanest roto work, showcasing edge accuracy, motion tracking, and fine hair/edge detailing on complex shots.\nSoftwares Used:\n• Silhouette FX / Boris FX Silhouette\n• The Foundry NUKE\n• Mocha Pro\nLet’s Connect:\n• Email: pavan.uddanti6@gmail.com",
-   "official": false,
-   "kind": "other",
-   "software": [
-    "nuke",
-    "silhouette",
-    "mocha"
    ],
    "score": 0
   }
